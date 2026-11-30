@@ -24,9 +24,9 @@ android {
     }
 
     // Release signing comes from ~/.gradle/gradle.properties so no key material is in the repo:
-    // cometReleaseStoreFile, cometReleaseStorePassword, cometReleaseKeyAlias, cometReleaseKeyPassword.
-    // Without them the release build is produced unsigned.
-    val releaseSigning = listOf("cometReleaseStoreFile", "cometReleaseStorePassword", "cometReleaseKeyAlias", "cometReleaseKeyPassword")
+    // cometTvReleaseStoreFile, cometTvReleaseStorePassword, cometTvReleaseKeyAlias,
+    // cometTvReleaseKeyPassword. Without them the release build is produced unsigned.
+    val releaseSigning = listOf("cometTvReleaseStoreFile", "cometTvReleaseStorePassword", "cometTvReleaseKeyAlias", "cometTvReleaseKeyPassword")
         .map { providers.gradleProperty(it).orNull }
     signingConfigs {
         if (releaseSigning.all { !it.isNullOrBlank() }) {
