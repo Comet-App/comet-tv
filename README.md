@@ -28,7 +28,7 @@ You need a device running Android 7.1 or newer. That includes Fire TV devices on
 
    ```sh
    adb connect <tv-ip-address>
-   adb install path/to/comet-tv.apk
+   adb install path/to/comet-tv-<version>.apk
    ```
 
 Comet TV then shows up in the TV's app list. To update, install a newer APK the same way. Your list and progress are kept.

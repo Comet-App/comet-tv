@@ -15,8 +15,9 @@ android {
         // Fire OS 6 (Fire TV Stick 2nd gen and newer) is API 25.
         minSdk = 25
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        // The release workflow passes these from the git tag (v1.2.3 → 1.2.3 / 10203).
+        versionCode = providers.gradleProperty("versionCode").getOrElse("1").toInt()
+        versionName = providers.gradleProperty("versionName").getOrElse("0.1.0")
 
         // Serve the catalog endpoints on the device from aniwaves.tv HTML (data/site/) until the
         // backend ships /api/tv/v1. Turn off with -PlocalBackend=false.

@@ -111,6 +111,17 @@ cometTvReleaseKeyPassword=…
 
 If any of these are missing, the release build is produced unsigned.
 
+### Publishing a release
+
+Pushing a tag like `v1.2.3` runs `.github/workflows/release-android.yml`. The workflow runs the tests and builds a signed APK with version name `1.2.3` and version code `10203`. It then publishes the APK as `comet-tv-1.2.3.apk` on a new GitHub Release.
+
+```sh
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+The workflow signs the APK with the keystore stored in these repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`. If any of them is missing, it stops rather than publish an unsigned APK.
+
 ## Tests
 
 ```sh
