@@ -10,7 +10,8 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "tv.aniwaves.app"
+        // The package name devices and stores see. Code stays in the tv.aniwaves.app namespace.
+        applicationId = "tv.cometapp.moe"
         // Fire OS 6 (Fire TV Stick 2nd gen and newer) is API 25.
         minSdk = 25
         targetSdk = 35
