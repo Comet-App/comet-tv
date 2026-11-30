@@ -1,0 +1,10 @@
+<resources>
+    <color name="ic_launcher_background">#FFFAFAF7</color>
+    <color name="window_background">#FFFAFAF7</color>
+
+    <style name="Theme.AniwaveTV" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
